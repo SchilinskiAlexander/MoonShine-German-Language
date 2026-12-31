@@ -16,6 +16,12 @@
       "homepage": "https://schilinskialexander.com"
     }
   ],
+  "funding": [
+    {
+      "type": "github",
+      "url": "https://github.com/sponsors/SchilinskiAlexander"
+    }
+  ],
   "require": {
     "php": "^8.2|^8.3"
   },
